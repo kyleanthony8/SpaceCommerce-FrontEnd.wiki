@@ -1,1 +1,1 @@
-![Home Page](<blockquote class="imgur-embed-pub" lang="en" data-id="a/gkc2qY0" data-context="false" ><a href="//imgur.com/a/gkc2qY0"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![Home Page]([img]https://i.imgur.com/8D7pRwO.jpg[/img])
