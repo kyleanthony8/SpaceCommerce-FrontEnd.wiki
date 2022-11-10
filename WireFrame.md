@@ -1,1 +1,1 @@
-![Home Page](https://files.slack.com/files-pri/T0351JZQ0-F0493E5A5NK/1.png)
+![Home Page](<blockquote class="imgur-embed-pub" lang="en" data-id="a/gkc2qY0" data-context="false" ><a href="//imgur.com/a/gkc2qY0"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
