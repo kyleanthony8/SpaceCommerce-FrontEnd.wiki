@@ -1,1 +1,0 @@
-![Home Page](https://imgur.com/8D7pRwO)
